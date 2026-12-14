@@ -15,7 +15,7 @@ export default function AuthPage() {
   return (
     <div className="auth-page">
       <ThemeToggle />
-      <div className="auth-page__art" inert>
+      <div className="auth-page__art" aria-hidden="true">
         <AuthArt />
       </div>
       <main className="auth-page__card">
