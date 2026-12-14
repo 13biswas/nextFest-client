@@ -1,0 +1,21 @@
+.protected-page-layout {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  background: var(--theme-bg);
+}
+
+.protected-page-layout__content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
+.protected-page-layout__content > .dashboard-layout {
+  min-height: 0;
+  flex: 1;
+}
+
+.protected-page-layout__content > .dashboard-layout > .dashboard {
+  min-height: 0;
+}

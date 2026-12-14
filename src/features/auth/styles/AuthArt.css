@@ -1,0 +1,118 @@
+/* Fills .auth-page__art without adding to its height. The cqw / cqh units
+   below are percentages of this panel, replacing the vw / svh of a full page. */
+.auth-art {
+  --art-bg: var(--auth-bg, #1a1a1a);
+  --art-text: var(--auth-text, #ffffff);
+
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  background: var(--art-bg);
+  font-family: inherit;
+}
+
+.auth-art *,
+.auth-art *::before {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-art__scroller {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scroll-behavior: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--auth-border, #444444) transparent;
+}
+
+.auth-art__section {
+  display: flex;
+  height: 100cqh;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  overflow: hidden;
+}
+
+.auth-art__playground {
+  width: min(700px, 80cqw);
+  height: min(500px, 75cqh);
+  aspect-ratio: auto;
+  overflow: hidden;
+}
+
+/* The extra 200cqh is the scroll distance for stacking and scaling */
+.auth-art__stage {
+  height: 300cqh;
+}
+
+.auth-art__services {
+  position: sticky;
+  top: 0;
+  display: flex;
+  height: 100cqh;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.auth-art__header {
+  position: relative;
+  width: 100%;
+  padding: 0 2rem;
+  background: var(--art-bg);
+  will-change: transform;
+}
+
+.auth-art__header:nth-child(2) {
+  z-index: 2;
+}
+
+.auth-art__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.auth-art__svg text {
+  fill: var(--art-text);
+  font-family: inherit;
+  font-size: 170px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+}
+
+/* Pulled up so the copy starts arriving as the headlines finish shrinking */
+.auth-art__copy {
+  position: relative;
+  margin-top: -45cqh;
+  padding: 2rem 2rem 25cqh;
+}
+
+.auth-art .auth-art__text {
+  --clip-value: 100%;
+  position: relative;
+  width: min(100%, 52rem);
+  margin: 0 auto;
+  color: #4f4f4f;
+  color: color-mix(in srgb, var(--art-text) 24%, var(--art-bg));
+  font-size: clamp(1.75rem, 5cqw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.125;
+  text-align: center;
+}
+
+.auth-art__text::before {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  color: var(--art-text);
+  clip-path: inset(0 0 var(--clip-value) 0);
+  pointer-events: none;
+  will-change: clip-path;
+}

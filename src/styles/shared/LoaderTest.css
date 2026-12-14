@@ -1,0 +1,29 @@
+.loader-test {
+  width: min(100% - 2rem, 48rem);
+  margin: 3rem auto;
+}
+
+.loader-test__example {
+  margin-top: 1.5rem;
+  padding: 1.25rem;
+  border: 1px solid currentColor;
+}
+
+.loader-test__example h2 {
+  margin-top: 0;
+}
+
+.loader-test__example button {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+}
+
+.loader-test__example button:disabled {
+  cursor: not-allowed;
+  opacity: 0.75;
+}

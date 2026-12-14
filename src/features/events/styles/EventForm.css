@@ -1,0 +1,158 @@
+.event-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  color: var(--dashboard-text, var(--theme-text));
+}
+
+.modal-overlay:has(.event-form) {
+  background: rgb(7 7 6 / 78%);
+  backdrop-filter: blur(5px);
+}
+
+.modal-overlay:has(.event-form) .modal-card {
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-surface, var(--theme-surface));
+  color: var(--dashboard-text, var(--theme-text));
+}
+
+.modal-overlay:has(.event-form) .modal-header {
+  border-bottom-color: var(--dashboard-border, var(--theme-border));
+}
+
+.modal-overlay:has(.event-form) .modal-header h3 {
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+}
+
+.modal-overlay:has(.event-form) .modal-close {
+  border-color: var(--dashboard-border, var(--theme-border));
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+}
+
+.modal-overlay:has(.event-form) .modal-close:hover {
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.event-form .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.event-form .form-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--dashboard-muted, var(--theme-muted));
+  font-weight: 650;
+}
+
+.event-form .form-group input:not([type="file"]),
+.event-form .form-group select,
+.event-form .form-group textarea {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-bg, var(--theme-bg));
+  color: var(--dashboard-text, var(--theme-text));
+  font: inherit;
+}
+
+.event-form .form-group textarea {
+  resize: vertical;
+}
+
+.event-form .form-group input:focus-visible,
+.event-form .form-group select:focus-visible,
+.event-form .form-group textarea:focus-visible {
+  border-color: var(--dashboard-gold, var(--theme-accent));
+  outline: 2px solid var(--dashboard-gold-bright, var(--theme-accent-bright));
+  outline-offset: 2px;
+}
+
+.event-form-error {
+  margin: 0;
+  color: #f0a49a;
+}
+
+.event-form .form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.event-form .primary-btn,
+.event-form .secondary-btn,
+.event-form__file-input::file-selector-button {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--dashboard-gold, var(--theme-accent));
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.event-form .primary-btn:hover:not(:disabled),
+.event-form .secondary-btn:hover:not(:disabled),
+.event-form__file-input::file-selector-button:hover {
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.event-form .primary-btn,
+.event-form .secondary-btn,
+.event-form__location-button,
+.event-form .form-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.event-form__group-notice,
+.event-form .form-docs > label {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.event-form .form-docs {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.event-form__location-button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.event-form__location-button:disabled:hover {
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+}
+
+.event-form__file-input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-bg, var(--theme-bg));
+  color: var(--dashboard-text, var(--theme-text));
+  font: inherit;
+}
+
+.event-form__file-input::file-selector-button {
+  margin-right: 0.85rem;
+}
+
+.event-form__file-input:focus-visible {
+  outline: 2px solid var(--dashboard-gold-bright, var(--theme-accent-bright));
+  outline-offset: 3px;
+}

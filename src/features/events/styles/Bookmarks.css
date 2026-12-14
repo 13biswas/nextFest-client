@@ -1,0 +1,185 @@
+.bookmarks-page {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.bookmarks-page__header,
+.bookmarks-page__status,
+.bookmarks-grid {
+  width: min(100%, 67rem);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.bookmarks-page__header {
+  margin-bottom: 2rem;
+}
+
+.bookmarks-page__header h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+  color: var(--dashboard-text, var(--theme-text));
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+
+.bookmarks-page__intro {
+  margin-bottom: 0;
+  color: var(--dashboard-muted, var(--theme-muted));
+  font-size: 1.05rem;
+}
+
+.bookmarks-page__empty {
+  width: min(100%, 67rem);
+  margin: 0 auto;
+  padding: 1rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-surface, var(--theme-surface));
+}
+
+.bookmarks-page__status {
+  margin: 0 auto 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-surface, var(--theme-surface));
+}
+
+.bookmarks-page__status p {
+  margin: 0;
+}
+
+.bookmarks-page__status button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--dashboard-gold, var(--theme-accent));
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bookmarks-page__status button:hover {
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.bookmarks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+.bookmark-card {
+  overflow: hidden;
+  min-width: 0;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-surface, var(--theme-surface));
+  color: var(--dashboard-text, var(--theme-text));
+  transition: transform 160ms ease;
+}
+
+.bookmark-card:hover {
+  transform: translateY(-2px);
+  border-color: rgb(var(--theme-accent-rgb) / 65%);
+}
+
+.bookmark-card__image {
+  display: grid;
+  width: 100%;
+  height: 11rem;
+  object-fit: cover;
+  place-items: center;
+}
+
+.bookmark-card__image--empty {
+  background: var(--dashboard-surface-raised, var(--theme-surface-raised));
+  color: var(--dashboard-gold, var(--theme-accent));
+}
+
+.bookmark-card__content {
+  padding: 1.25rem;
+}
+
+.bookmark-card__content h2 {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+  overflow-wrap: anywhere;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.bookmark-card__details {
+  display: grid;
+  gap: 0.75rem;
+  margin: 0;
+}
+
+.bookmark-card__details dt {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--dashboard-muted, var(--theme-muted));
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.bookmark-card__details dd {
+  margin: 0.2rem 0 0;
+  overflow-wrap: anywhere;
+  color: var(--dashboard-text, var(--theme-text));
+}
+
+.bookmark-card__actions {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.bookmark-card__actions button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--dashboard-gold, var(--theme-accent));
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.bookmark-card__actions button:hover:not(:disabled),
+.bookmark-card__actions button:hover {
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.bookmark-card__actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.bookmarks-page__empty,
+.bookmarks-page__status[role="alert"] {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.bookmarks-page :focus-visible {
+  outline: 2px solid var(--dashboard-gold-bright, var(--theme-accent-bright));
+  outline-offset: 3px;
+}

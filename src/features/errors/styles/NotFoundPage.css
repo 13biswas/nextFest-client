@@ -1,0 +1,72 @@
+.not-found-page {
+  display: grid;
+  min-height: 100vh;
+  min-height: 100svh;
+  place-items: center;
+  padding: 2rem;
+  background: #fff;
+  color: #111;
+  color-scheme: light;
+  text-align: center;
+}
+
+.not-found-page__content {
+  width: min(100%, 38rem);
+}
+
+.not-found-page__eyebrow {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.not-found-page__code {
+  margin: 0.25rem 0 0;
+  font-size: clamp(7rem, 26vw, 14rem);
+  font-weight: 900;
+  letter-spacing: -0.1em;
+  line-height: 0.95;
+}
+
+.not-found-page__title {
+  margin: 1.5rem 0 0;
+  font-size: clamp(1.5rem, 5vw, 2.25rem);
+}
+
+.not-found-page__message {
+  margin: 0.75rem 0 0;
+  color: #444;
+  line-height: 1.6;
+}
+
+.not-found-page__link {
+  display: inline-block;
+  margin-top: 2rem;
+  padding: 0.85rem 1.25rem;
+  border: 2px solid #111;
+  background: #111;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background-color 150ms ease,
+    color 150ms ease;
+}
+
+.not-found-page__link:hover {
+  background: #fff;
+  color: #111;
+}
+
+.not-found-page__link:focus-visible {
+  outline: 3px solid #111;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .not-found-page__link {
+    transition: none;
+  }
+}

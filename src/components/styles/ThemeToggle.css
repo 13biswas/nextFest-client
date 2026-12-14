@@ -1,0 +1,42 @@
+.theme-toggle {
+  position: fixed;
+  z-index: 1200;
+  bottom: 1rem;
+  left: 1rem;
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+  place-items: center;
+  border: 1px solid var(--theme-border);
+  background: var(--theme-toggle-bg);
+  color: var(--theme-toggle-icon);
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease,
+    transform 180ms ease;
+}
+
+.theme-toggle:hover {
+  border-color: var(--theme-accent);
+  background: var(--theme-accent);
+  color: var(--theme-bg);
+}
+
+.theme-toggle:active {
+  transform: scale(0.94);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid var(--theme-accent-bright);
+  outline-offset: 3px;
+}
+
+.theme-toggle svg {
+  width: 1.35rem;
+  height: 1.35rem;
+  transition: transform 220ms ease;
+}

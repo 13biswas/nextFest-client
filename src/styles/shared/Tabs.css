@@ -1,0 +1,24 @@
+.tabs {
+  display: flex;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  margin: 0.5rem 5rem;
+  border-bottom: 1px solid currentColor;
+}
+
+.tab {
+  position: relative;
+  margin-top: 0.55rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid currentColor;
+  border-bottom: 0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tab:focus-visible {
+  z-index: 1;
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}

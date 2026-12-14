@@ -1,0 +1,204 @@
+.my-groups-page {
+  --group-border: var(--theme-border);
+  --group-gold: var(--theme-accent);
+  --group-gold-bright: var(--theme-accent-bright);
+  --group-text: var(--theme-text);
+  --group-muted: var(--theme-muted);
+  --dashboard-border: var(--group-border);
+  --dashboard-gold: var(--group-gold);
+  --dashboard-gold-bright: var(--group-gold-bright);
+  --dashboard-text: var(--group-text);
+  --dashboard-muted: var(--group-muted);
+
+  margin-top: 0;
+  margin-bottom: 0;
+  color: var(--group-text);
+}
+
+.my-groups-page__header,
+.my-groups-page__status,
+.my-groups-page__panel {
+  width: min(100%, 67rem);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.my-groups-page__header {
+  margin-bottom: 2rem;
+}
+
+.my-groups-page__header h1 {
+  margin-bottom: 0.75rem;
+  color: var(--group-text);
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+
+.my-groups-page__intro {
+  margin-bottom: 0;
+  color: var(--group-muted);
+  font-size: 1.05rem;
+}
+
+.my-groups-page__status {
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--group-border);
+  background: var(--theme-surface);
+  color: var(--group-muted);
+}
+
+.my-groups-page__status p {
+  margin: 0 0 0.5rem;
+}
+
+.my-groups-page__status button {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--group-gold);
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--group-gold-bright);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.my-groups-page__status button:hover {
+  background: var(--group-gold);
+  color: var(--theme-bg);
+}
+
+.my-groups-page .tabs {
+  width: min(100%, 67rem);
+  margin: 0 auto;
+  border-bottom: 1px solid var(--group-border);
+}
+
+.my-groups-page .tab {
+  border-color: var(--group-border);
+  border-bottom: 0;
+  background: var(--theme-surface);
+  border-bottom-color: transparent;
+  color: var(--group-muted);
+}
+
+.my-groups-page .tab[aria-selected="true"] {
+  border-color: var(--group-gold);
+  border-bottom-color: var(--group-gold);
+  background: var(--group-gold);
+  color: var(--theme-bg);
+}
+
+.my-groups-page .tab:hover:not([aria-selected="true"]) {
+  background: var(--theme-surface-raised);
+  color: var(--group-gold-bright);
+}
+
+.my-groups-page .tab:focus-visible {
+  outline: 2px solid var(--group-gold-bright);
+  outline-offset: 3px;
+}
+
+.my-groups-page__panel {
+  padding-top: 1.5rem;
+}
+
+.my-groups-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+.my-groups-page__empty {
+  padding: 1rem;
+  border: 1px solid var(--group-border);
+  background: var(--theme-surface);
+  color: var(--group-muted);
+}
+
+.my-groups-page :focus-visible {
+  outline: 2px solid var(--group-gold-bright);
+  outline-offset: 3px;
+}
+
+.my-groups-page .go-to-link {
+  border-color: var(--group-gold);
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--group-gold-bright);
+}
+
+.my-groups-page .go-to-link:hover {
+  background: var(--group-gold);
+  color: var(--theme-bg);
+}
+
+.group-card .group-card__delete-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: 0 1rem 1rem 0;
+  padding: 1rem;
+  font: inherit;
+  cursor: pointer;
+  border: 1px solid #d77c70;
+  color: #f0a49a;
+}
+
+.group-card .group-card__delete-button:hover:not(:disabled) {
+  background: #d77c70;
+  color: var(--theme-bg);
+}
+
+.delete-group-confirmation {
+  display: grid;
+  gap: 1rem;
+}
+
+.delete-group-confirmation__message {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  border-left: 0.3rem solid #d77c70;
+  background: var(--dashboard-surface, var(--theme-surface));
+  color: var(--dashboard-text, var(--theme-text));
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.delete-group-confirmation__actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.delete-group-confirmation button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.65rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--dashboard-gold, var(--theme-accent));
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.delete-group-confirmation button:hover:not(:disabled) {
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.delete-group-confirmation button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.delete-group-confirmation .delete-group-confirmation__confirm {
+  border-color: #d77c70;
+  color: #f0a49a;
+}

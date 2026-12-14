@@ -1,0 +1,35 @@
+.group-icon {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex: 0 0 auto;
+  margin-inline-end: 0.4rem;
+  vertical-align: -0.16em;
+}
+
+:is(h1, h2, h3) > .group-icon {
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.12em;
+}
+
+.group-card__logo-fallback > .group-icon {
+  width: 1.5rem;
+  height: 1.5rem;
+  margin: 0;
+}
+
+.group-detail__logo--fallback > .group-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0;
+}
+
+.group-card__meta {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.group-card__meta > span {
+  display: inline-flex;
+  align-items: center;
+}

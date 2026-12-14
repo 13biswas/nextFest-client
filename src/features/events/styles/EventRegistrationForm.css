@@ -1,0 +1,235 @@
+.event-registration-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.modal-overlay:has(.event-registration-form) {
+  background: rgb(7 7 6 / 78%);
+  backdrop-filter: blur(5px);
+}
+
+.modal-overlay:has(.event-registration-form) .modal-card {
+  border: 1px solid var(--event-border, var(--dashboard-border, var(--theme-border)));
+  background: var(--event-surface, var(--dashboard-surface, var(--theme-surface)));
+  color: var(--event-text, var(--dashboard-text, var(--theme-text)));
+}
+
+.modal-overlay:has(.event-registration-form) .modal-header {
+  border-bottom-color: var(--event-border, var(--dashboard-border, var(--theme-border)));
+}
+
+.modal-overlay:has(.event-registration-form) .modal-header h3 {
+  color: var(--event-gold-bright, var(--dashboard-gold-bright, var(--theme-accent-bright)));
+}
+
+.modal-overlay:has(.event-registration-form) .modal-close {
+  border-color: var(--event-border, var(--dashboard-border, var(--theme-border)));
+  color: var(--event-gold-bright, var(--dashboard-gold-bright, var(--theme-accent-bright)));
+}
+
+.modal-overlay:has(.event-registration-form) .modal-close:hover {
+  background: var(--event-gold, var(--dashboard-gold, var(--theme-accent)));
+  color: var(--theme-bg);
+}
+
+.event-registration-field {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.event-registration-field label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--event-muted, var(--dashboard-muted, var(--theme-muted)));
+  font-weight: 700;
+}
+
+.event-registration-field input,
+.event-registration-field select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--event-border, var(--dashboard-border, var(--theme-border)));
+  background: var(--event-bg, var(--dashboard-bg, var(--theme-bg)));
+  color: var(--event-text, var(--dashboard-text, var(--theme-text)));
+  font: inherit;
+}
+
+.event-registration-field input[aria-invalid="true"],
+.event-registration-field select[aria-invalid="true"] {
+  border-color: #e57970;
+}
+
+.event-registration-field p,
+.event-registration-terms p,
+.event-registration-form__submit-error {
+  margin: 0;
+  color: #f0a49a;
+  line-height: 1.5;
+}
+
+.event-registration-field--location {
+  grid-column: 1 / -1;
+}
+
+.event-registration-location {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: nowrap;
+  gap: 0.65rem;
+}
+
+.event-registration-location input {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.event-registration-location button,
+.event-registration-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  margin: 0;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--event-gold, var(--dashboard-gold, var(--theme-accent)));
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--event-gold-bright, var(--dashboard-gold-bright, var(--theme-accent-bright)));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.event-registration-location button:hover:not(:disabled),
+.event-registration-actions button:hover:not(:disabled) {
+  background: var(--event-gold, var(--dashboard-gold, var(--theme-accent)));
+  color: var(--theme-bg);
+}
+
+.event-registration-location button:disabled,
+.event-registration-actions button:disabled {
+  cursor: wait;
+  opacity: 0.6;
+}
+
+.event-registration-location button:disabled:hover,
+.event-registration-actions button:disabled:hover {
+  background: transparent;
+}
+
+.event-detail .event-registration-form button {
+  margin: 0;
+}
+
+.event-detail .event-registration-form button:hover:not(:disabled) {
+  background: var(--event-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.event-detail .event-registration-form button:disabled:hover {
+  background: transparent;
+}
+
+.event-registration-terms,
+.event-registration-form__submit-error,
+.event-registration-actions {
+  grid-column: 1 / -1;
+}
+
+.event-registration-terms {
+  padding: 0.9rem;
+  border: 1px solid var(--event-border, var(--dashboard-border, var(--theme-border)));
+  background: var(--event-surface, var(--dashboard-surface, var(--theme-surface)));
+}
+
+.event-registration-terms label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  line-height: 1.5;
+}
+
+.event-registration-terms label > .event-icon {
+  margin-top: 0.15rem;
+  color: var(--event-gold, var(--dashboard-gold, var(--theme-accent)));
+}
+
+.event-registration-terms label > input {
+  order: -1;
+}
+
+.event-registration-terms label > input + .event-icon {
+  order: 0;
+}
+
+.event-registration-terms input {
+  flex: 0 0 auto;
+  width: 1rem;
+  height: 1rem;
+  margin: 0.2rem 0 0;
+  accent-color: var(--event-gold, var(--dashboard-gold, var(--theme-accent)));
+}
+
+.event-registration-terms input[aria-invalid="true"] {
+  outline: 1px solid #b00020;
+  outline-offset: 2px;
+}
+
+.event-registration-form__submit-error {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid #e57970;
+}
+
+.event-registration-actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.event-registration-form :focus-visible {
+  outline: 2px solid var(--event-gold-bright, var(--dashboard-gold-bright, var(--theme-accent-bright)));
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .event-registration-form {
+    grid-template-columns: 1fr;
+  }
+
+  .event-registration-field--location,
+  .event-registration-terms,
+  .event-registration-form__submit-error,
+  .event-registration-actions {
+    grid-column: auto;
+  }
+
+  .event-registration-location {
+    align-items: stretch;
+  }
+
+  .event-registration-actions button {
+    width: 100%;
+  }
+
+  .event-registration-location button {
+    flex: 0 0 auto;
+    padding-right: 0.6rem;
+    padding-left: 0.6rem;
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  .event-registration-actions {
+    flex-direction: column-reverse;
+  }
+}

@@ -1,0 +1,8 @@
+.protected-footer {
+  padding: 1rem;
+  border-top: 1px solid var(--theme-border);
+  background: var(--theme-bg);
+  color: var(--theme-muted);
+  font-size: 0.875rem;
+  text-align: center;
+}

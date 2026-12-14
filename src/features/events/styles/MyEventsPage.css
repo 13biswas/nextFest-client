@@ -1,0 +1,186 @@
+.my-events-page {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.my-events-page__header,
+.my-events-page__status,
+.my-events-page__panel {
+  width: min(100%, 67rem);
+  margin-right: auto;
+  margin-left: auto;
+}
+
+.my-events-page__header {
+  margin-bottom: 2rem;
+}
+
+.my-events-page__header h1 {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.75rem;
+  color: var(--dashboard-text, var(--theme-text));
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+}
+
+.my-events-page__intro {
+  margin-bottom: 0;
+  color: var(--dashboard-muted, var(--theme-muted));
+  font-size: 1.05rem;
+}
+
+.my-events-page__status {
+  margin-bottom: 1rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-surface, var(--theme-surface));
+}
+
+.my-events-page__status p {
+  margin: 0 0 0.5rem;
+}
+
+.my-events-page__status button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--dashboard-gold, var(--theme-accent));
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.my-events-page__status button:hover {
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.my-events-page__panel {
+  padding-top: 1.5rem;
+}
+
+.my-events-page .tabs {
+  justify-content: flex-start;
+  gap: 0.4rem;
+  margin: 0 3.25rem 1rem;
+  border-bottom-color: var(--dashboard-border, var(--theme-border));
+}
+
+.my-events-page .tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition:
+    background-color 160ms ease,
+    border-color 160ms ease,
+    color 160ms ease;
+  border-color: var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-surface, var(--theme-surface));
+  color: var(--dashboard-muted, var(--theme-muted));
+}
+
+.my-events-page .tab:hover {
+  background: var(--dashboard-surface-raised, var(--theme-surface-raised));
+  color: var(--dashboard-text, var(--theme-text));
+}
+
+.my-events-page .tab[aria-selected="true"] {
+  border-color: var(--dashboard-gold, var(--theme-accent));
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+
+.my-events-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+}
+
+.my-events-page__empty {
+  padding: 1rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  background: var(--dashboard-surface, var(--theme-surface));
+}
+
+.delete-event-confirmation {
+  display: grid;
+  gap: 1rem;
+}
+
+.delete-event-confirmation__message {
+  margin: 0;
+  padding: 1rem;
+  border: 1px solid var(--dashboard-border, var(--theme-border));
+  border-left-width: 0.3rem;
+  border-left-color: var(--dashboard-gold, var(--theme-accent));
+  background: var(--dashboard-surface, var(--theme-surface));
+  color: var(--dashboard-text, var(--theme-text));
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.delete-event-confirmation__message::before {
+  content: "Warning";
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--dashboard-gold, var(--theme-accent));
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.delete-event-confirmation__actions {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.delete-event-confirmation button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.65rem;
+  padding: 0.65rem 1rem;
+  border: 1px solid var(--dashboard-gold, var(--theme-accent));
+  background: rgb(var(--theme-accent-rgb) / 8%);
+  color: var(--dashboard-gold-bright, var(--theme-accent-bright));
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.delete-event-confirmation button:hover:not(:disabled) {
+  background: var(--dashboard-gold, var(--theme-accent));
+  color: var(--theme-bg);
+}
+
+.delete-event-confirmation button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.delete-event-confirmation__confirm {
+  border-width: 2px;
+  border-color: #d77c70;
+  color: #f0a49a;
+}
+
+.delete-event-confirmation :focus-visible {
+  outline: 2px solid var(--dashboard-gold-bright, var(--theme-accent-bright));
+  outline-offset: 3px;
+}
+
+.my-events-page :focus-visible {
+  outline: 2px solid var(--dashboard-gold-bright, var(--theme-accent-bright));
+  outline-offset: 3px;
+}
