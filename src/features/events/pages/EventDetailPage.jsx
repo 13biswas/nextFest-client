@@ -61,6 +61,11 @@ export default function EventDetailPage() {
       return;
     }
 
+    if (response.data?.emailSent === false) {
+      window.location.reload();
+      return;
+    }
+
     toast.success(
       response.message ||
         "Registration completed successfully. A confirmation email has been sent",
