@@ -69,7 +69,10 @@ export default function EventCard({
 
       <p>
         <strong>
-          <Icon name={event.mode === "online" ? "monitor" : "building"} className="event-icon" />
+          <Icon
+            name={event.mode === "online" ? "monitor" : "building"}
+            className="event-icon"
+          />
           Mode:
         </strong>{" "}
         {event.mode?.toUpperCase()}
@@ -111,7 +114,6 @@ export default function EventCard({
       <Link
         className="go-to-link"
         to={`/events/${event._id}`}
-        target="_blank"
         rel="noopener noreferrer"
       >
         <Icon name="ticket" className="event-icon" />
