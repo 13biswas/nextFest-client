@@ -138,7 +138,9 @@ export default function EventDetailPage() {
     );
   } else if (!eventStarted && !isAuthenticated) {
     registrationAction = (
-      <Link to="/login">Login to register for this event</Link>
+      <Link to="/login" className="go-to-link">
+        Login to register for this event
+      </Link>
     );
   } else if (!eventStarted && isPrivateGroupEvent) {
     if (!isAuthenticated) {
@@ -195,6 +197,10 @@ export default function EventDetailPage() {
   return (
     <main className="event-detail">
       <nav className="event-detail__nav" aria-label="Event sections">
+        <Link to="/dashboard">
+          <Icon name="monitor" className="event-icon" />
+          Dashboard
+        </Link>
         <a href="#overview">
           <Icon name="ticket" className="event-icon" />
           Overview

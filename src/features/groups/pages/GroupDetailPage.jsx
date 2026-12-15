@@ -15,6 +15,7 @@ import EventForm from "@/features/events/components/EventForm";
 import GroupForm from "@/features/groups/components/GroupForm";
 import GroupEventCard from "@/features/groups/components/GroupEventCard";
 import ManageGroupDocsCard from "@/features/groups/components/ManageGroupDocsCard";
+import DashboardHomeButton from "@/components/layout/DashboardHomeButton.jsx";
 import "@/styles/shared/Tabs.css";
 import "@/features/groups/styles/GroupIcons.css";
 import "@/features/groups/styles/GroupDetailPage.css";
@@ -219,7 +220,7 @@ export default function GroupDetailPage() {
               <Icon name="clapperboard" className="group-icon" />
             </div>
           )}
-          <div>
+          <div className="group-detail__identity-content">
             <p className="group-detail__eyebrow">
               <Icon name="clapperboard" className="group-icon" />
               Community group
@@ -232,6 +233,7 @@ export default function GroupDetailPage() {
               />
               {group.isPrivate ? "Private group" : "Public group"}
             </span>
+            <DashboardHomeButton />
           </div>
         </div>
       </header>
