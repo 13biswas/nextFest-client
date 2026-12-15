@@ -137,7 +137,9 @@ export default function EventDetailPage() {
       </span>
     );
   } else if (!eventStarted && !isAuthenticated) {
-    registrationAction = <p>Login to register for this event</p>;
+    registrationAction = (
+      <Link to="/login">Login to register for this event</Link>
+    );
   } else if (!eventStarted && isPrivateGroupEvent) {
     if (!isAuthenticated) {
       registrationAction = (
