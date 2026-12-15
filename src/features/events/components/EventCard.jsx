@@ -114,7 +114,6 @@ export default function EventCard({
       <Link
         className="go-to-link"
         to={`/events/${event._id}`}
-        target="_blank"
         rel="noopener noreferrer"
       >
         <Icon name="ticket" className="event-icon" />

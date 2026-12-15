@@ -169,7 +169,6 @@ export default function RecommendedEvents() {
 
                 <Link
                   to={`/events/${event._id}`}
-                  target="_blank"
                   rel="noopener noreferrer"
                   className="go-to-link"
                 >

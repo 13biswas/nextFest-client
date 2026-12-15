@@ -103,7 +103,6 @@ export default function RecentEventsCarousel({ userId }) {
                 <Link
                   to={`/events/${event.id}`}
                   className="go-to-link"
-                  target="_blank"
                   rel="noopener noreferrer"
                 >
                   View event

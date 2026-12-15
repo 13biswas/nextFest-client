@@ -100,7 +100,6 @@ export default function EventCard({
       <Link
         className="event-card__details go-to-link"
         to={`/events/${event._id}`}
-        target="_blank"
         rel="noopener noreferrer"
       >
         <Icon name="calendar" className="group-icon" />

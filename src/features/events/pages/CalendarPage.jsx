@@ -271,7 +271,6 @@ export default function CalendarPage() {
                           key={event._id}
                           to={`/events/${event._id}`}
                           title={`${event.title} at ${formatEventTime(event.date)}`}
-                          target="_blank"
                           rel="noopener noreferrer"
                         >
                           <span className="calendar__event-time">

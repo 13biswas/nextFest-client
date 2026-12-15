@@ -158,7 +158,6 @@ export default function UpcomingEvents() {
               <Link
                 className="upcoming-event-card__link go-to-link"
                 to={`/events/${event._id}`}
-                target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`View details for ${event.title}`}
               >

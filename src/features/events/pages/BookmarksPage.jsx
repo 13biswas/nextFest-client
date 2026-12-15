@@ -168,7 +168,6 @@ export default function BookmarksPage() {
                     <Link
                       to={`/events/${event._id}`}
                       className="go-to-link"
-                      target="_blank"
                       rel="noopener noreferrer"
                     >
                       <Icon name="ticket" className="event-icon" />

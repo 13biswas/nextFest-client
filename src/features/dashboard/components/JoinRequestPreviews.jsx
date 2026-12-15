@@ -53,7 +53,6 @@ function RequestCards({ requests, kind }) {
           {request.group?._id ? (
             <Link
               to={`/groups/${request.group._id}`}
-              target="_blank"
               rel="noopener noreferrer"
               className="go-to-link"
             >

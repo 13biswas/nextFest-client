@@ -103,7 +103,6 @@ export default function GroupCard({ group, currentUserId, onDelete }) {
           <Link
             className="go-to-link"
             to={`/groups/${group._id}`}
-            target="_blank"
             rel="noopener noreferrer"
           >
             <Icon name="clapperboard" className="group-icon" />
