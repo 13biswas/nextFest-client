@@ -61,14 +61,6 @@ export default function EventDetailPage() {
       return;
     }
 
-    if (response.data?.emailSent === false) {
-      toast.error(
-        `${response.message} Close the registration form and refresh this event page to see your registration status.`,
-        { duration: 8000 },
-      );
-      return;
-    }
-
     toast.success(
       response.message ||
         "Registration completed successfully. A confirmation email has been sent",
