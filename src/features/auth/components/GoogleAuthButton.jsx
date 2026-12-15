@@ -7,6 +7,12 @@ export default function GoogleAuthButton({ mode }) {
   const navigate = useNavigate();
   const { handleGoogleAuth } = useAuth();
   const [error, setError] = useState("");
+  const [previousMode, setPreviousMode] = useState(mode);
+
+  if (mode !== previousMode) {
+    setPreviousMode(mode);
+    setError("");
+  }
 
   const handleSuccess = async ({ credential }) => {
     setError("");
@@ -24,7 +30,7 @@ export default function GoogleAuthButton({ mode }) {
       <GoogleLogin
         onSuccess={handleSuccess}
         onError={() => setError("Google authentication failed")}
-        text={mode === "signup" ? "signup_with" : "signin_with"}
+        text="continue_with"
       />
       {error && <p role="alert">{error}</p>}
     </div>

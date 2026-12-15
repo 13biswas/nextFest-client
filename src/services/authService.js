@@ -3,7 +3,7 @@ const API = import.meta.env.VITE_BACKEND_API_URL || "http://localhost:3113/api";
 async function handleResponse(res) {
   const data = await res.json().catch(() => null);
   if (!res.ok) {
-    throw new Error(data.message || "Request failed");
+    throw new Error(data?.message || "Request failed");
   }
   return data;
 }
